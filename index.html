@@ -1,0 +1,536 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="会津若松市栄町の居酒屋ばんげや。会津坂下産馬刺し、桜レバー刺し、高遠蕎麦、会津の地酒と日本全国の日本酒を楽しむ和モダンな居酒屋サイト。"
+    />
+    <title>居酒屋ばんげや｜会津若松の馬刺し・会津地酒・全国の日本酒</title>
+    <meta property="og:title" content="居酒屋ばんげや｜馬刺しと会津地酒・全国の日本酒" />
+    <meta
+      property="og:description"
+      content="会津坂下産馬刺し、桜レバー刺し、高遠蕎麦。会津の地酒から全国の日本酒まで、旨い肴と一緒に。"
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="./assets/hero.jpg"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "居酒屋ばんげや",
+        "servesCuisine": ["郷土料理", "居酒屋", "焼き鳥", "そば"],
+        "telephone": "+81-242-32-9112",
+        "address": {
+          "@type": "PostalAddress",
+          "postalCode": "965-0871",
+          "addressRegion": "福島県",
+          "addressLocality": "会津若松市",
+          "streetAddress": "栄町1-38",
+          "addressCountry": "JP"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+            "opens": "17:00",
+            "closes": "22:30"
+          }
+        ],
+        "sameAs": [
+          "https://www.instagram.com/bangeya.happy/",
+          "https://www.gurutto-aizu.com/detail/8/index.html",
+          "https://tabelog.com/fukushima/A0705/A070501/7002555/"
+        ],
+        "image": [
+          "./assets/hero.jpg",
+          "./assets/basashi.jpg",
+          "./assets/liver.jpg"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">本文へ移動</a>
+
+    <header class="site-header" aria-label="サイトヘッダー">
+      <a class="brand" href="#top" aria-label="居酒屋ばんげや トップへ">
+        <span class="brand-name">居酒屋ばんげや</span>
+      </a>
+      <nav class="header-nav" aria-label="ページ内メニュー">
+        <a href="#sake">日本酒</a>
+        <a href="#special">名物</a>
+        <a href="#menu">お品書き</a>
+        <a href="#voice">口コミ</a>
+        <a href="#access">アクセス</a>
+      </nav>
+      <a class="header-action" href="tel:0242329112">0242-32-9112</a>
+    </header>
+
+    <main id="main">
+      <section id="top" class="hero">
+        <div class="hero-media hero-slider" aria-hidden="true">
+          <img
+            class="hero-slide is-active"
+            src="./assets/hero.jpg"
+            alt=""
+            loading="eager"
+          />
+          <img class="hero-slide" src="./assets/basashi.jpg" alt="" loading="lazy" />
+          <img class="hero-slide" src="./assets/interior.jpg" alt="" loading="lazy" />
+          <img class="hero-slide" src="./assets/soba.jpg" alt="" loading="lazy" />
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-inner">
+          <p class="eyebrow">Aizu Wakamatsu / Sakaemachi</p>
+          <h1 class="hero-title">
+            <span class="hero-title-line">会津の夜は、</span>
+            <span class="hero-title-line">馬刺しと日本酒で深くなる。</span>
+          </h1>
+          <p class="hero-lead">
+            会津坂下産の馬刺し、桜レバー刺し、辛み大根で味わう高遠蕎麦。
+            会津の地酒から日本全国の銘酒まで、料理に合わせて楽しめる品揃えがばんげやの強みです。
+            市役所近くで、ひとり飲みから宴会まで落ち着いて過ごせる居酒屋です。
+          </p>
+          <div class="hero-actions" aria-label="主要導線">
+            <a class="btn btn-primary" href="tel:0242329112">電話で予約</a>
+            <a class="btn btn-secondary" href="#menu">メニューを見る</a>
+          </div>
+        </div>
+        <div class="hero-stamp" aria-hidden="true">
+          <span>會津</span>
+          <span>肴酒</span>
+        </div>
+        <div class="hero-dots" aria-label="トップ画像の切り替え">
+          <button class="is-active" type="button" data-hero-dot="0" aria-label="写真1を表示"></button>
+          <button type="button" data-hero-dot="1" aria-label="写真2を表示"></button>
+          <button type="button" data-hero-dot="2" aria-label="写真3を表示"></button>
+          <button type="button" data-hero-dot="3" aria-label="写真4を表示"></button>
+        </div>
+      </section>
+
+      <section class="quick-info" aria-label="店舗概要">
+        <dl>
+          <div>
+            <dt>日本酒</dt>
+            <dd>会津地酒と全国の銘酒</dd>
+          </div>
+          <div>
+            <dt>営業時間</dt>
+            <dd>17:00-22:30 / L.O.22:00</dd>
+          </div>
+          <div>
+            <dt>定休日</dt>
+            <dd>日曜日</dd>
+          </div>
+          <div>
+            <dt>住所</dt>
+            <dd>福島県会津若松市栄町1-38</dd>
+          </div>
+          <div>
+            <dt>駐車場</dt>
+            <dd>店舗前あり</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="sake" class="sake-section">
+        <div class="sake-copy">
+          <p class="eyebrow">Sake Selection</p>
+          <h2>会津の地酒も、全国の銘酒も。酒好きが選べる居酒屋。</h2>
+          <p>
+            飛露喜、写楽、会津中将、会津娘など会津の地酒を中心に、十四代、獺祭、雅山流など日本全国の日本酒も取り揃え。
+            馬刺し、桜レバー、串焼き、蕎麦に合わせて、その日の一杯を選べます。
+          </p>
+        </div>
+        <div class="sake-board" aria-label="日本酒の強み">
+          <div>
+            <span>01</span>
+            <strong>会津地酒</strong>
+            <p>地元の酒蔵の味を、会津の料理と一緒に。</p>
+          </div>
+          <div>
+            <span>02</span>
+            <strong>全国銘酒</strong>
+            <p>県外の人気銘柄や希少酒も楽しめる品揃え。</p>
+          </div>
+          <div>
+            <span>03</span>
+            <strong>料理と相性</strong>
+            <p>馬刺し、桜レバー、蕎麦まで酒が進む肴が揃います。</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="special" class="section section-cream">
+        <div class="section-head">
+          <p class="eyebrow">Signature</p>
+          <h2>ばんげやを選ぶ理由</h2>
+          <p>
+            口コミと掲載情報から見える強みは、会津の食材、希少な馬刺し、会津地酒と全国の日本酒、
+            そしてカウンターで味わう温度のある時間です。
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature feature-large">
+            <img
+              src="./assets/basashi.jpg"
+              alt="会津坂下産馬刺し"
+            />
+            <div>
+              <span class="tag">会津坂下産</span>
+              <h3>辛し味噌で食べる、鮮度のよい馬刺し</h3>
+              <p>
+                赤身の旨みをさっぱり味わう会津らしい一皿。日本酒との相性を目当てに訪れる声が目立ちます。
+              </p>
+            </div>
+          </article>
+          <article class="feature">
+            <img
+              src="./assets/liver.jpg"
+              alt="桜レバー刺し"
+            />
+            <div>
+              <span class="tag">希少</span>
+              <h3>とろける桜レバー刺し</h3>
+              <p>鮮度があるから出せる名物。入荷状況は来店前の確認がおすすめです。</p>
+            </div>
+          </article>
+          <article class="feature">
+            <img
+              src="./assets/soba.jpg"
+              alt="高遠そば"
+            />
+            <div>
+              <span class="tag">〆の一杯</span>
+              <h3>辛み大根の高遠蕎麦</h3>
+              <p>十割蕎麦と辛み大根の喉ごし。地酒のあとに余韻を残す、会津らしい締めです。</p>
+            </div>
+          </article>
+          <article class="feature">
+            <img
+              src="./assets/kushi.jpg"
+              alt="串もの"
+            />
+            <div>
+              <span class="tag">カウンター</span>
+              <h3>目の前で焼く串もの</h3>
+              <p>焼き鳥、つくね、砂肝、手羽先など。香ばしい火入れを待つ時間も酒の肴に。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="instagram-flow-section" aria-label="Instagram投稿">
+        <div class="instagram-flow-head">
+          <div>
+            <p class="eyebrow">Instagram</p>
+            <h2>Instagramで日々更新中。新入荷の日本酒も、季節の一皿も。</h2>
+            <p>
+              地酒、全国の日本酒、旬のおすすめ、営業のお知らせを写真で発信。
+              来店前に最新のばんげやをチェックできます。
+            </p>
+          </div>
+          <a class="instagram-flow-link" href="https://www.instagram.com/bangeya.happy/" target="_blank" rel="noreferrer">
+            @bangeya.happy
+          </a>
+        </div>
+        <div class="instagram-flow" aria-label="Instagram写真ギャラリー">
+          <div class="instagram-track">
+            <a class="instagram-tile" href="https://www.instagram.com/bangeya.happy/" target="_blank" rel="noreferrer">
+              <img src="./assets/hero.jpg" alt="新入荷の日本酒と料理" />
+              <span>新入荷の日本酒</span>
+            </a>
+            <a class="instagram-tile" href="https://www.instagram.com/bangeya.happy/" target="_blank" rel="noreferrer">
+              <img src="./assets/basashi.jpg" alt="会津坂下産 馬刺し" />
+              <span>会津坂下産 馬刺し</span>
+            </a>
+            <a class="instagram-tile" href="https://www.instagram.com/bangeya.happy/" target="_blank" rel="noreferrer">
+              <img src="./assets/liver.jpg" alt="桜レバー刺し" />
+              <span>桜レバー刺し</span>
+            </a>
+            <a class="instagram-tile" href="https://www.instagram.com/bangeya.happy/" target="_blank" rel="noreferrer">
+              <img src="./assets/kushi.jpg" alt="串焼き" />
+              <span>串焼き</span>
+            </a>
+            <a class="instagram-tile" href="https://www.instagram.com/bangeya.happy/" target="_blank" rel="noreferrer">
+              <img src="./assets/sub-soba.jpg" alt="高遠蕎麦" />
+              <span>高遠蕎麦</span>
+            </a>
+            <a class="instagram-tile" href="https://www.instagram.com/bangeya.happy/" target="_blank" rel="noreferrer">
+              <img src="./assets/interior.jpg" alt="店内の雰囲気" />
+              <span>店内の雰囲気</span>
+            </a>
+            <a class="instagram-tile" href="https://www.instagram.com/bangeya.happy/" target="_blank" rel="noreferrer" aria-hidden="true" tabindex="-1">
+              <img src="./assets/hero.jpg" alt="" />
+              <span>新入荷の日本酒</span>
+            </a>
+            <a class="instagram-tile" href="https://www.instagram.com/bangeya.happy/" target="_blank" rel="noreferrer" aria-hidden="true" tabindex="-1">
+              <img src="./assets/basashi.jpg" alt="" />
+              <span>会津坂下産 馬刺し</span>
+            </a>
+            <a class="instagram-tile" href="https://www.instagram.com/bangeya.happy/" target="_blank" rel="noreferrer" aria-hidden="true" tabindex="-1">
+              <img src="./assets/liver.jpg" alt="" />
+              <span>桜レバー刺し</span>
+            </a>
+            <a class="instagram-tile" href="https://www.instagram.com/bangeya.happy/" target="_blank" rel="noreferrer" aria-hidden="true" tabindex="-1">
+              <img src="./assets/kushi.jpg" alt="" />
+              <span>串焼き</span>
+            </a>
+            <a class="instagram-tile" href="https://www.instagram.com/bangeya.happy/" target="_blank" rel="noreferrer" aria-hidden="true" tabindex="-1">
+              <img src="./assets/sub-soba.jpg" alt="" />
+              <span>高遠蕎麦</span>
+            </a>
+            <a class="instagram-tile" href="https://www.instagram.com/bangeya.happy/" target="_blank" rel="noreferrer" aria-hidden="true" tabindex="-1">
+              <img src="./assets/interior.jpg" alt="" />
+              <span>店内の雰囲気</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="voice" class="section section-ink">
+        <div class="section-head">
+          <p class="eyebrow">Reviews</p>
+          <h2>おすすめの声から見える魅力</h2>
+        </div>
+        <div class="voice-grid">
+          <figure class="voice">
+            <blockquote>「日本酒に馬刺しの組み合わせは最高！」</blockquote>
+            <figcaption>ふくラボ！投稿より</figcaption>
+          </figure>
+          <figure class="voice">
+            <blockquote>「そばの香りがふわっと鼻にぬけました。」</blockquote>
+            <figcaption>ふくラボ！投稿より</figcaption>
+          </figure>
+          <figure class="voice">
+            <blockquote>「雰囲気会津らしく素敵でした」</blockquote>
+            <figcaption>ふくラボ！投稿より</figcaption>
+          </figure>
+          <figure class="voice">
+            <blockquote>「メニューも豊富にあり、いろいろ楽しめる」</blockquote>
+            <figcaption>エキテン投稿より</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="menu" class="section menu-section">
+        <div class="section-head">
+          <p class="eyebrow">Menu</p>
+          <h2>お品書き</h2>
+          <p>掲載メニューをもとに、スマホで選びやすいよう名物・定番・日本酒を整理しました。</p>
+        </div>
+
+        <div class="menu-tabs" role="tablist" aria-label="メニュー切り替え">
+          <button class="menu-tab is-active" type="button" role="tab" aria-selected="true" data-menu-tab="food">
+            料理
+          </button>
+          <button class="menu-tab" type="button" role="tab" aria-selected="false" data-menu-tab="drink">
+            日本酒・お飲み物
+          </button>
+        </div>
+
+        <div class="menu-panel is-active" id="food" role="tabpanel">
+          <div class="menu-list">
+            <article>
+              <span>名物</span>
+              <h3>会津坂下産 馬刺し</h3>
+              <p>1,200円</p>
+            </article>
+            <article>
+              <span>入荷確認</span>
+              <h3>桜レバー刺し</h3>
+              <p>希少品</p>
+            </article>
+            <article>
+              <span>〆</span>
+              <h3>高遠そば</h3>
+              <p>数量限定</p>
+            </article>
+            <article>
+              <span>串物</span>
+              <h3>かしら / つくね / ねぎ間 / 手羽先</h3>
+              <p>1串 各250円</p>
+            </article>
+            <article>
+              <span>人気</span>
+              <h3>栃尾産名物ジャンボ油揚げ</h3>
+              <p>900円</p>
+            </article>
+            <article>
+              <span>定番</span>
+              <h3>目光の唐揚げ / 鶏の唐揚げ</h3>
+              <p>各900円</p>
+            </article>
+            <article>
+              <span>肴</span>
+              <h3>馬肉の煮込み / 味噌味モツ煮込み</h3>
+              <p>750円 / 800円</p>
+            </article>
+            <article>
+              <span>会津</span>
+              <h3>手作りいか人参 / 山椒漬</h3>
+              <p>500円 / 600円</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="menu-panel" id="drink" role="tabpanel" hidden>
+          <p class="drink-lead">
+            会津の地酒を軸に、日本全国の日本酒まで。料理に合わせて選ぶ楽しさを大切にしています。
+          </p>
+          <div class="menu-list">
+            <article>
+              <span>地酒</span>
+              <h3>飛露喜 特別メニュー</h3>
+              <p>1,100円-</p>
+            </article>
+            <article>
+              <span>地酒</span>
+              <h3>会津中将 / 会津娘 / 写楽</h3>
+              <p>800円-</p>
+            </article>
+            <article>
+              <span>希少酒</span>
+              <h3>十四代 / 獺祭 / 雅山流</h3>
+              <p>1,000円-</p>
+            </article>
+            <article>
+              <span>ビール</span>
+              <h3>エビス生 / サッポロ生</h3>
+              <p>800円 / 700円</p>
+            </article>
+            <article>
+              <span>サワー</span>
+              <h3>レモンサワー / 緑茶ハイ / ハイボール</h3>
+              <p>各700円</p>
+            </article>
+            <article>
+              <span>焼酎</span>
+              <h3>芋・麦・米・黒糖・泡盛など</h3>
+              <p>500円-</p>
+            </article>
+          </div>
+        </div>
+        <p class="menu-note">価格・入荷は変わる場合があります。予約時に店舗へご確認ください。</p>
+      </section>
+
+      <section class="section gallery-section" aria-label="写真ギャラリー">
+        <div class="gallery">
+          <figure>
+            <img src="./assets/interior.jpg" alt="ばんげや店内" />
+            <figcaption>カウンター、テーブル、座敷でゆっくり</figcaption>
+          </figure>
+          <figure>
+            <img src="./assets/sub-soba.jpg" alt="高遠蕎麦" />
+            <figcaption>辛み大根で食べる高遠蕎麦</figcaption>
+          </figure>
+          <figure>
+            <img src="./assets/exterior.jpg" alt="店舗外観" />
+            <figcaption>市役所栄町第二庁舎前にリニューアルOPEN</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section movie-section">
+        <div class="section-head">
+          <p class="eyebrow">Movie</p>
+          <h2>動画で見るばんげや</h2>
+        </div>
+        <div class="movie-grid">
+          <a
+            class="movie-card"
+            href="https://www.youtube.com/watch?v=FzhJZo9pybw"
+            target="_blank"
+            rel="noreferrer"
+            data-video-id="FzhJZo9pybw"
+            aria-label="居酒屋ばんげや 動画1を再生"
+          >
+            <img src="./assets/youtube-fzh.jpg" alt="居酒屋ばんげや 動画1のサムネイル" />
+            <span class="movie-play" aria-hidden="true"></span>
+            <span class="movie-label">動画を見る</span>
+          </a>
+          <a
+            class="movie-card"
+            href="https://www.youtube.com/watch?v=nbFYwaf35vA"
+            target="_blank"
+            rel="noreferrer"
+            data-video-id="nbFYwaf35vA"
+            aria-label="居酒屋ばんげや 動画2を再生"
+          >
+            <img src="./assets/youtube-nbfy.jpg" alt="居酒屋ばんげや 動画2のサムネイル" />
+            <span class="movie-play" aria-hidden="true"></span>
+            <span class="movie-label">動画を見る</span>
+          </a>
+        </div>
+      </section>
+
+      <section id="access" class="section access-section">
+        <div class="access-copy">
+          <p class="eyebrow">Access</p>
+          <h2>会津若松市役所の近く。夜の一軒目にも、旅の締めにも。</h2>
+          <ul>
+            <li>〒965-0871 福島県会津若松市栄町1-38</li>
+            <li>会津若松駅よりタクシーで約7分</li>
+            <li>店舗前駐車場あり</li>
+            <li>電話予約: <a href="tel:0242329112">0242-32-9112</a></li>
+          </ul>
+          <div class="access-actions">
+            <a
+              class="btn btn-primary"
+              href="https://www.google.com/maps/search/?api=1&query=%E5%B1%85%E9%85%92%E5%B1%8B%E3%81%B0%E3%82%93%E3%81%92%E3%82%84%20%E7%A6%8F%E5%B3%B6%E7%9C%8C%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E5%B8%82%E6%A0%84%E7%94%BA1-38"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Googleマップで開く
+            </a>
+          </div>
+        </div>
+        <iframe
+          class="map"
+          title="居酒屋ばんげやの地図"
+          src="https://www.google.com/maps?q=%E5%B1%85%E9%85%92%E5%B1%8B%E3%81%B0%E3%82%93%E3%81%92%E3%82%84%20%E7%A6%8F%E5%B3%B6%E7%9C%8C%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E5%B8%82%E6%A0%84%E7%94%BA1-38&output=embed"
+          loading="lazy"
+        ></iframe>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>居酒屋ばんげや / 0242-32-9112 / 福島県会津若松市栄町1-38</p>
+      <p>
+        写真・メニュー参照:
+        <a href="https://www.gurutto-aizu.com/detail/8/index.html" target="_blank" rel="noreferrer">ぐるっと会津</a>
+        /
+        <a href="https://tabelog.com/fukushima/A0705/A070501/7002555/dtlmenu/" target="_blank" rel="noreferrer">食べログ</a>
+        /
+        口コミ参照:
+        <a href="https://www.fukulabo.net/shop/shop.shtml?s=4995" target="_blank" rel="noreferrer">ふくラボ！</a>
+        /
+        <a href="https://www.ekiten.jp/shop_1912901/" target="_blank" rel="noreferrer">エキテン</a>
+      </p>
+    </footer>
+
+    <nav class="mobile-cta" aria-label="スマホ用固定導線">
+      <a class="mobile-phone" href="tel:0242329112" aria-label="0242-32-9112に電話する">
+        <span>電話問い合わせ</span>
+        <strong>0242-32-9112</strong>
+      </a>
+      <a
+        href="https://www.google.com/maps/search/?api=1&query=%E5%B1%85%E9%85%92%E5%B1%8B%E3%81%B0%E3%82%93%E3%81%92%E3%82%84%20%E7%A6%8F%E5%B3%B6%E7%9C%8C%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E5%B8%82%E6%A0%84%E7%94%BA1-38"
+        target="_blank"
+        rel="noreferrer"
+      >
+        地図
+      </a>
+      <a href="https://www.instagram.com/bangeya.happy/" target="_blank" rel="noreferrer">Instagram</a>
+    </nav>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
